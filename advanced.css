@@ -1,0 +1,310 @@
+/*
+ * CSS Grid Layout Project - Advanced Layout Styles
+ * Author: Molla Samser
+ * Website: https://rskworld.in
+ * Email: help@rskworld.in | info@rskworld.com | support@rskworld.in
+ * Phone: +91 93305 39277
+ * Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147
+ * Year: 2026
+ * RSK World - Free Programming Resources & Source Code
+ */
+
+.advanced-page {
+  padding: 2rem 0 4rem;
+}
+
+.advanced-page .page-title {
+  margin-bottom: 0.5rem;
+  font-size: 1.75rem;
+}
+
+.advanced-page .page-intro {
+  margin-bottom: 2rem;
+  color: var(--color-muted, #6c757d);
+}
+
+/* Subgrid demo (with fallback) */
+.subgrid-demo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.subgrid-item {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 3;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: var(--color-surface, #fff);
+  border-radius: 0.5rem;
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.1);
+}
+
+@supports not (grid-template-rows: subgrid) {
+  .subgrid-item {
+    grid-template-rows: auto auto auto;
+    grid-row: span 1;
+  }
+}
+
+.subgrid-item h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.subgrid-item p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-muted, #6c757d);
+}
+
+@media (max-width: 600px) {
+  .subgrid-demo {
+    grid-template-columns: 1fr;
+  }
+  .subgrid-item {
+    grid-row: span 1;
+  }
+}
+
+/* Flexbox order & align-self */
+.flex-advanced {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: stretch;
+  min-height: 140px;
+}
+
+.flex-adv-item {
+  padding: 1rem 1.25rem;
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: 0.5rem;
+  font-weight: 600;
+}
+
+.flex-adv-item.order-1 { order: 1; }
+.flex-adv-item.order-2 { order: 2; }
+.flex-adv-item.order-3 { order: 3; }
+
+.flex-adv-item.align-end { align-self: flex-end; }
+.flex-adv-item.align-center { align-self: center; }
+
+/* Multi-column */
+.multicol {
+  column-count: 2;
+  column-gap: 2rem;
+  column-rule: 1px solid #dee2e6;
+}
+
+.multicol p {
+  margin: 0 0 0.75rem;
+  font-size: 0.95rem;
+  color: var(--color-muted, #6c757d);
+}
+
+@media (max-width: 500px) {
+  .multicol {
+    column-count: 1;
+  }
+}
+
+/* Fluid typography */
+.fluid-text {
+  font-size: clamp(1.125rem, 2vw + 1rem, 1.5rem);
+  line-height: 1.4;
+  margin: 0 0 0.5rem;
+}
+
+.fluid-text-small {
+  font-size: clamp(0.875rem, 1.5vw + 0.75rem, 1rem);
+  color: var(--color-muted, #6c757d);
+  margin: 0;
+}
+
+/* Aspect ratio */
+.aspect-demo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.aspect-box {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-info));
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 600;
+}
+
+.aspect-box.ratio-16-9 { aspect-ratio: 16 / 9; }
+.aspect-box.ratio-1-1 { aspect-ratio: 1 / 1; }
+.aspect-box.ratio-4-3 { aspect-ratio: 4 / 3; }
+
+/* minmax / fit-content grid */
+.minmax-grid {
+  display: grid;
+  grid-template-columns: minmax(100px, 1fr) minmax(150px, 2fr) minmax(80px, 200px);
+  gap: 1rem;
+}
+
+.minmax-item {
+  padding: 1rem;
+  background: #e9ecef;
+  border-radius: 0.5rem;
+  text-align: center;
+  font-weight: 500;
+}
+
+[data-theme="dark"] .minmax-item {
+  background: var(--color-surface);
+}
+
+@media (max-width: 500px) {
+  .minmax-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Focus styles */
+.focus-demo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.focusable-link,
+.focusable-btn {
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: box-shadow 0.2s ease;
+}
+
+.focusable-link {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.focusable-btn {
+  background: var(--color-dark, #212529);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.focusable-link:focus-visible,
+.focusable-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--color-info);
+}
+
+[data-theme="dark"] .focusable-btn {
+  background: var(--color-info);
+  color: var(--color-dark);
+}
+
+/* CSS-only tabs */
+.css-tabs {
+  max-width: 480px;
+}
+
+.tabs-radio {
+  position: relative;
+}
+
+.tabs-radio input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tabs-radio label {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  margin-inline-end: 0.25rem;
+  background: var(--color-light, #f8f9fa);
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem 0.5rem 0 0;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.tabs-radio label:hover {
+  background: #e9ecef;
+}
+
+.tabs-radio #tab1:checked ~ label[for="tab1"],
+.tabs-radio #tab2:checked ~ label[for="tab2"],
+.tabs-radio #tab3:checked ~ label[for="tab3"] {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+
+.tab-panel {
+  display: none;
+  padding: 1rem;
+  background: var(--color-surface, #fff);
+  border: 1px solid #dee2e6;
+  border-radius: 0 0 0.5rem 0.5rem;
+  margin-top: -1px;
+}
+
+.tabs-radio #tab1:checked ~ #panel1,
+.tabs-radio #tab2:checked ~ #panel2,
+.tabs-radio #tab3:checked ~ #panel3 {
+  display: block;
+}
+
+/* Logical properties */
+.logical-demo {
+  padding: 1rem;
+  background: var(--color-light, #f8f9fa);
+  border-radius: 0.5rem;
+}
+
+.logical-box {
+  padding-block: 1rem;
+  padding-inline: 1.5rem;
+  margin-inline: auto;
+  max-inline-size: 100%;
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Glassmorphism */
+.glass-wrap {
+  padding: 2rem;
+  background: linear-gradient(135deg, #0d6efd 0%, #0dcaf0 50%, #6f42c1 100%);
+  border-radius: 1rem;
+}
+
+.glass-card {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0.75rem;
+  color: #fff;
+}
+
+.glass-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.glass-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  opacity: 0.95;
+}

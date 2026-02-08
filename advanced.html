@@ -1,0 +1,181 @@
+<!--
+  CSS Grid Layout Project - Advanced Layouts
+  Author: Molla Samser
+  Website: https://rskworld.in
+  Email: help@rskworld.in | info@rskworld.com | support@rskworld.in
+  Phone: +91 93305 39277
+  Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147
+  Year: 2026
+  RSK World - Free Programming Resources & Source Code
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Molla Samser - rskworld.in">
+  <title>Advanced Layouts - CSS Grid | RSK World</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="layouts.css">
+  <link rel="stylesheet" href="advanced.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Grid Layout</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="layouts.html">Layouts</a>
+        <a href="advanced.html">Advanced</a>
+        <a href="https://rskworld.in/contact.php" target="_blank" rel="noopener">Contact</a>
+      </nav>
+      <button class="theme-toggle" aria-label="Toggle dark mode" title="Dark / Light mode">
+        <i class="fas fa-moon theme-icon theme-icon-moon"></i>
+        <i class="fas fa-sun theme-icon theme-icon-sun"></i>
+      </button>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" class="advanced-page">
+    <div class="container">
+      <h1 class="page-title">Advanced Layout Features</h1>
+      <p class="page-intro">Subgrid, Flexbox order/align-self, multi-column, fluid typography, and more. By <a href="https://rskworld.in">RSK World</a> - Molla Samser, 2026.</p>
+
+      <!-- Subgrid (with fallback) -->
+      <section class="layout-section">
+        <h2>Subgrid (fallback: normal grid)</h2>
+        <div class="subgrid-demo">
+          <div class="subgrid-item">
+            <h3>Item 1</h3>
+            <p>Row 1</p>
+            <p>Row 2</p>
+          </div>
+          <div class="subgrid-item">
+            <h3>Item 2</h3>
+            <p>Row 1</p>
+            <p>Row 2</p>
+          </div>
+          <div class="subgrid-item">
+            <h3>Item 3</h3>
+            <p>Row 1</p>
+            <p>Row 2</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flexbox order & align-self -->
+      <section class="layout-section">
+        <h2>Flexbox: order & align-self</h2>
+        <div class="flex-advanced">
+          <div class="flex-adv-item order-2">Order 2</div>
+          <div class="flex-adv-item order-3 align-end">Order 3, align end</div>
+          <div class="flex-adv-item order-1">Order 1</div>
+          <div class="flex-adv-item align-center">Align center</div>
+        </div>
+      </section>
+
+      <!-- Multi-column -->
+      <section class="layout-section">
+        <h2>Multi-column layout</h2>
+        <div class="multicol">
+          <p>First paragraph. CSS multi-column layout splits content into columns like a newspaper. Column count and gap are controlled by column-count and column-gap.</p>
+          <p>Second paragraph. Useful for long text blocks without changing the DOM structure. Responsive by using column-width or media queries.</p>
+          <p>Third paragraph. By RSK World - Molla Samser. Advanced layout techniques for modern web design.</p>
+        </div>
+      </section>
+
+      <!-- Fluid typography -->
+      <section class="layout-section">
+        <h2>Fluid typography (clamp)</h2>
+        <p class="fluid-text">This text scales smoothly between min and max viewport width using clamp().</p>
+        <p class="fluid-text-small">Smaller fluid text for captions or secondary content.</p>
+      </section>
+
+      <!-- Aspect ratio & object-fit -->
+      <section class="layout-section">
+        <h2>Aspect ratio & object-fit</h2>
+        <div class="aspect-demo">
+          <div class="aspect-box ratio-16-9"><span>16:9</span></div>
+          <div class="aspect-box ratio-1-1"><span>1:1</span></div>
+          <div class="aspect-box ratio-4-3"><span>4:3</span></div>
+        </div>
+      </section>
+
+      <!-- Grid with minmax and fit-content -->
+      <section class="layout-section">
+        <h2>Grid: minmax() & fit-content()</h2>
+        <div class="minmax-grid">
+          <div class="minmax-item">Min 100px</div>
+          <div class="minmax-item">Flexible</div>
+          <div class="minmax-item">Max 200px</div>
+        </div>
+      </section>
+
+      <!-- Focus-visible & custom focus -->
+      <section class="layout-section">
+        <h2>Focus styles (keyboard nav)</h2>
+        <div class="focus-demo">
+          <a href="#focus-1" class="focusable-link">Link 1</a>
+          <a href="#focus-2" class="focusable-link">Link 2</a>
+          <button type="button" class="focusable-btn">Button</button>
+        </div>
+      </section>
+
+      <!-- CSS-only tabs -->
+      <section class="layout-section">
+        <h2>CSS-only tabs</h2>
+        <div class="css-tabs">
+          <div class="tabs-radio">
+            <input type="radio" name="tabs" id="tab1" checked>
+            <input type="radio" name="tabs" id="tab2">
+            <input type="radio" name="tabs" id="tab3">
+            <label for="tab1">Tab 1</label>
+            <label for="tab2">Tab 2</label>
+            <label for="tab3">Tab 3</label>
+            <div class="tab-panel" id="panel1">Content for tab one. Pure CSS, no JavaScript.</div>
+            <div class="tab-panel" id="panel2">Content for tab two. By RSK World.</div>
+            <div class="tab-panel" id="panel3">Content for tab three. 2026.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Logical properties -->
+      <section class="layout-section">
+        <h2>Logical properties (RTL-friendly)</h2>
+        <div class="logical-demo">
+          <div class="logical-box">margin-inline / padding-block</div>
+        </div>
+      </section>
+
+      <!-- Glassmorphism card -->
+      <section class="layout-section">
+        <h2>Glassmorphism card</h2>
+        <div class="glass-wrap">
+          <div class="glass-card">
+            <h3>Glass card</h3>
+            <p>Backdrop blur + semi-transparent background.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <button type="button" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 <a href="https://rskworld.in">RSK World</a> - Molla Samser. CSS Grid Layout Project.</p>
+      <p class="footer-contact">Contact: <a href="mailto:help@rskworld.in">help@rskworld.in</a> | +91 93305 39277</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!--
+  CSS Grid Layout Project
+  Author: Molla Samser
+  Website: https://rskworld.in
+  Email: help@rskworld.in | info@rskworld.com | support@rskworld.in
+  Phone: +91 93305 39277
+  Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147
+  Year: 2026
+  RSK World - Free Programming Resources & Source Code
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Molla Samser - rskworld.in">
+  <title>CSS Grid Layout - Modern Layouts | RSK World</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Skip to main (accessibility) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header with Flexbox -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Grid Layout</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="layouts.html">Layouts</a>
+        <a href="advanced.html">Advanced</a>
+        <a href="https://rskworld.in/contact.php" target="_blank" rel="noopener">Contact</a>
+      </nav>
+      <button class="theme-toggle" aria-label="Toggle dark mode" title="Dark / Light mode">
+        <i class="fas fa-moon theme-icon theme-icon-moon"></i>
+        <i class="fas fa-sun theme-icon theme-icon-sun"></i>
+      </button>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+  <!-- Hero Section - CSS Grid -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Modern CSS Grid & Flexbox Layouts</h1>
+      <p>Responsive design patterns and layout techniques for the modern web.</p>
+      <a href="layouts.html" class="btn btn-primary">Explore Layouts</a>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-card">Grid</div>
+      <div class="hero-card">Flexbox</div>
+      <div class="hero-card">Responsive</div>
+    </div>
+  </section>
+
+  <!-- Features - Grid Layout -->
+  <section class="features" id="features">
+    <div class="container">
+      <h2 class="section-title">Layout Techniques</h2>
+      <div class="features-grid">
+        <article class="feature-card">
+          <i class="fas fa-th-large feature-icon"></i>
+          <h3>CSS Grid</h3>
+          <p>Two-dimensional layout system for rows and columns. Perfect for complex page structures.</p>
+        </article>
+        <article class="feature-card">
+          <i class="fas fa-align-justify feature-icon"></i>
+          <h3>Flexbox</h3>
+          <p>One-dimensional layout for distributing space along a single axis. Ideal for components.</p>
+        </article>
+        <article class="feature-card">
+          <i class="fas fa-mobile-alt feature-icon"></i>
+          <h3>Responsive Design</h3>
+          <p>Fluid layouts that adapt to any screen size using media queries and flexible units.</p>
+        </article>
+        <article class="feature-card">
+          <i class="fas fa-puzzle-piece feature-icon"></i>
+          <h3>Layout Patterns</h3>
+          <p>Holy grail, card grids, masonry-style and more with modern CSS.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery - Grid with auto-fit -->
+  <section class="gallery">
+    <div class="container">
+      <h2 class="section-title">Grid Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item"><span>1</span></div>
+        <div class="gallery-item"><span>2</span></div>
+        <div class="gallery-item"><span>3</span></div>
+        <div class="gallery-item"><span>4</span></div>
+        <div class="gallery-item"><span>5</span></div>
+        <div class="gallery-item"><span>6</span></div>
+        <div class="gallery-item"><span>7</span></div>
+        <div class="gallery-item"><span>8</span></div>
+        <div class="gallery-item"><span>9</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Holy Grail-style layout demo -->
+  <section class="holy-grail-demo">
+    <div class="container">
+      <h2 class="section-title">Holy Grail Layout (Grid)</h2>
+      <div class="holy-grail">
+        <header class="hg-header">Header</header>
+        <aside class="hg-sidebar-left">Left Sidebar</aside>
+        <main class="hg-main">Main Content</main>
+        <aside class="hg-sidebar-right">Right Sidebar</aside>
+        <footer class="hg-footer">Footer</footer>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flexbox showcase -->
+  <section class="flexbox-showcase">
+    <div class="container">
+      <h2 class="section-title">Flexbox Patterns</h2>
+      <div class="flex-row">
+        <div class="flex-item">Item 1</div>
+        <div class="flex-item">Item 2</div>
+        <div class="flex-item">Item 3</div>
+      </div>
+      <div class="flex-row flex-center">
+        <div class="flex-item">Centered</div>
+      </div>
+      <div class="flex-row flex-space-between">
+        <div class="flex-item">Start</div>
+        <div class="flex-item">End</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scroll Snap Section -->
+  <section class="scroll-snap-section" aria-label="Scroll snap cards">
+    <div class="container">
+      <h2 class="section-title">Scroll Snap (Horizontal)</h2>
+      <div class="scroll-snap-wrapper">
+        <div class="scroll-snap-item"><span>1</span></div>
+        <div class="scroll-snap-item"><span>2</span></div>
+        <div class="scroll-snap-item"><span>3</span></div>
+        <div class="scroll-snap-item"><span>4</span></div>
+        <div class="scroll-snap-item"><span>5</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Container Queries Section -->
+  <section class="container-query-section">
+    <div class="container">
+      <h2 class="section-title">Container Queries (Resize to see)</h2>
+      <div class="cq-wrapper">
+        <div class="cq-card">
+          <div class="cq-card-inner">
+            <h3>Card A</h3>
+            <p>Layout changes by container width, not viewport.</p>
+          </div>
+        </div>
+        <div class="cq-card">
+          <div class="cq-card-inner">
+            <h3>Card B</h3>
+            <p>Narrow = stacked. Wide = side-by-side.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overlapping Grid -->
+  <section class="overlap-section">
+    <div class="container">
+      <h2 class="section-title">Overlapping Grid Items</h2>
+      <div class="overlap-grid">
+        <div class="overlap-base">Base layer</div>
+        <div class="overlap-floating">Floating</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Section -->
+  <section class="sticky-demo-section">
+    <div class="container sticky-demo-container">
+      <h2 class="section-title">Sticky Sidebar + Content</h2>
+      <div class="sticky-layout">
+        <aside class="sticky-sidebar">Sticky sidebar (scroll to see)</aside>
+        <div class="sticky-content">
+          <p>Content scrolls while sidebar sticks. Long content here to demonstrate sticky behavior. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Animated Grid -->
+  <section class="animated-section">
+    <div class="container">
+      <h2 class="section-title">Animated Grid (hover)</h2>
+      <div class="animated-grid">
+        <div class="animated-cell a">A</div>
+        <div class="animated-cell b">B</div>
+        <div class="animated-cell c">C</div>
+        <div class="animated-cell d">D</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bento Grid -->
+  <section class="bento-section">
+    <div class="container">
+      <h2 class="section-title">Bento Grid</h2>
+      <div class="bento-grid">
+        <div class="bento-item bento-wide">Wide</div>
+        <div class="bento-item">1</div>
+        <div class="bento-item">2</div>
+        <div class="bento-item bento-tall">Tall</div>
+        <div class="bento-item">3</div>
+        <div class="bento-item bento-wide">Wide</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- :has() selector demo -->
+  <section class="has-section">
+    <div class="container">
+      <h2 class="section-title">:has() Selector (hover card)</h2>
+      <div class="has-demo">
+        <div class="has-card">
+          <span class="has-badge">New</span>
+          <h3>Card title</h3>
+          <p>Hover to see parent change style.</p>
+        </div>
+        <div class="has-card">
+          <h3>Another card</h3>
+          <p>No badge here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tag list (flex wrap) -->
+  <section class="tags-section">
+    <div class="container">
+      <h2 class="section-title">Tags (Flex wrap)</h2>
+      <div class="tags-list">
+        <span class="tag">CSS Grid</span>
+        <span class="tag">Flexbox</span>
+        <span class="tag">Responsive</span>
+        <span class="tag">Layout</span>
+        <span class="tag">RSK World</span>
+        <span class="tag">2026</span>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 <a href="https://rskworld.in">RSK World</a> - Molla Samser. CSS Grid Layout Project.</p>
+      <p class="footer-contact">Contact: <a href="mailto:help@rskworld.in">help@rskworld.in</a> | +91 93305 39277</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

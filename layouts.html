@@ -1,0 +1,149 @@
+<!--
+  CSS Grid Layout Project - Layouts Demo Page
+  Author: Molla Samser
+  Website: https://rskworld.in
+  Email: help@rskworld.in | info@rskworld.com | support@rskworld.in
+  Phone: +91 93305 39277
+  Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147
+  Year: 2026
+  RSK World - Free Programming Resources & Source Code
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Molla Samser - rskworld.in">
+  <title>Layout Demos - CSS Grid Layout | RSK World</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="layouts.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Grid Layout</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="layouts.html">Layouts</a>
+        <a href="advanced.html">Advanced</a>
+        <a href="https://rskworld.in/contact.php" target="_blank" rel="noopener">Contact</a>
+      </nav>
+      <button class="theme-toggle" aria-label="Toggle dark mode" title="Dark / Light mode">
+        <i class="fas fa-moon theme-icon theme-icon-moon"></i>
+        <i class="fas fa-sun theme-icon theme-icon-sun"></i>
+      </button>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" class="layouts-page">
+    <div class="container">
+      <h1 class="page-title">Layout Patterns Demo</h1>
+      <p class="page-intro">Various CSS Grid and Flexbox layout techniques. By <a href="https://rskworld.in">RSK World</a> - Molla Samser, 2026.</p>
+
+      <!-- 12-column grid -->
+      <section class="layout-section">
+        <h2>12-Column Grid</h2>
+        <div class="grid-12">
+          <div class="col-12">12 cols</div>
+          <div class="col-6">6 cols</div>
+          <div class="col-6">6 cols</div>
+          <div class="col-4">4 cols</div>
+          <div class="col-4">4 cols</div>
+          <div class="col-4">4 cols</div>
+          <div class="col-3">3</div>
+          <div class="col-3">3</div>
+          <div class="col-3">3</div>
+          <div class="col-3">3</div>
+        </div>
+      </section>
+
+      <!-- Masonry-style with grid -->
+      <section class="layout-section">
+        <h2>Masonry-style Grid (dense)</h2>
+        <div class="masonry-grid">
+          <div class="masonry-item tall">Tall</div>
+          <div class="masonry-item">1</div>
+          <div class="masonry-item">2</div>
+          <div class="masonry-item wide">Wide</div>
+          <div class="masonry-item">3</div>
+          <div class="masonry-item">4</div>
+          <div class="masonry-item">5</div>
+        </div>
+      </section>
+
+      <!-- Card layout with flexbox -->
+      <section class="layout-section">
+        <h2>Card Row (Flexbox)</h2>
+        <div class="card-row">
+          <div class="card">
+            <h3>Card 1</h3>
+            <p>Flexbox card with equal height.</p>
+          </div>
+          <div class="card">
+            <h3>Card 2</h3>
+            <p>Content can vary in length.</p>
+          </div>
+          <div class="card">
+            <h3>Card 3</h3>
+            <p>Short.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sidebar layout -->
+      <section class="layout-section">
+        <h2>Sidebar Layout (Grid)</h2>
+        <div class="sidebar-layout">
+          <aside class="sidebar">Sidebar</aside>
+          <article class="content">Main content area. Responsive: sidebar stacks on small screens.</article>
+        </div>
+      </section>
+
+      <!-- Centered content -->
+      <section class="layout-section">
+        <h2>Centered Content (Flexbox)</h2>
+        <div class="center-layout">
+          <div class="center-box">Centered box</div>
+        </div>
+      </section>
+
+      <!-- Zigzag / alternating layout -->
+      <section class="layout-section">
+        <h2>Zigzag layout (alternating)</h2>
+        <div class="zigzag-list">
+          <div class="zigzag-item">
+            <div class="zigzag-content">Content A</div>
+            <div class="zigzag-visual">Visual 1</div>
+          </div>
+          <div class="zigzag-item zigzag-reverse">
+            <div class="zigzag-content">Content B</div>
+            <div class="zigzag-visual">Visual 2</div>
+          </div>
+          <div class="zigzag-item">
+            <div class="zigzag-content">Content C</div>
+            <div class="zigzag-visual">Visual 3</div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <button type="button" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 <a href="https://rskworld.in">RSK World</a> - Molla Samser. CSS Grid Layout Project.</p>
+      <p class="footer-contact">Contact: <a href="mailto:help@rskworld.in">help@rskworld.in</a> | +91 93305 39277</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
